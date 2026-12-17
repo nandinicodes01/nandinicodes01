@@ -1,81 +1,86 @@
-&#x20;\<div align="center">
 
-# 💜 NANDINI SHARMA
+<div align="center">
 
-### `Aspiring Developer | Creative Thinker | Tech Explorer`
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=200&section=header&text=NANDINI%20SHARMA&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Web%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Turning+Ideas+Into+Code;Exploring+Web+Development;Creating+Digital+Experiences;Learning+Today%2C+Building+Tomorrow](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=C084FC\&center=true\&vCenter=true\&width=600\&lines=Turning+Ideas+Into+Code;Exploring+Web+Development;Creating+Digital+Experiences;Learning+Today%2C+Building+Tomorrow)" />
+### 💜 Hello, I'm Nandini Sharma!
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080810,50:581c87,100\:c084fc&height=150&section=header&text=Welcome%20To%20My%20GitHub&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=38](https://capsule-render.vercel.app/api?type=waving\&color=0:080810,50:581c87,100\:c084fc\&height=150\&section=header\&text=Welcome%20To%20My%20GitHub\&fontSize=28\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38)" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Aspiring+Web+Developer;Creative+Thinker;AI+Enthusiast;Learning+New+Technologies;Building+Ideas+Into+Reality" />
 
-\</div>
+<p>
+  <a href="https://www.linkedin.com/in/nandini-sharma-3b72a9343/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/sa.khi091/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-C084FC?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+</p>
+
+</div>
+
+---
 
 ## ✨ About Me
 
-```yaml
-Name: Nandini Sharma
-Role: Aspiring Web Developer
-Currently_Learning:
-  - HTML
-  - CSS
-  - JavaScript
-Interests:
-  - Web Development
-  - Graphic Designing
-  - Artificial Intelligence
-Mindset: Learn | Create | Improve
-Goal: Build Something Meaningful
-```
+- 👩‍💻 Aspiring Web Developer
+- 🌱 Currently learning HTML, CSS & JavaScript
+- 🤖 Interested in Artificial Intelligence
+- 🎨 Passionate about Graphic Designing
+- 💡 Love exploring new technologies and creative ideas
+- 🚀 Focused on learning, improving and building projects
 
-## 💻 Tech Stack & Tools
+---
 
-\<p align="center"> \<img src="[https://skillicons.dev/icons?i=html,css,js,vscode,github,git&theme=dark](https://skillicons.dev/icons?i=html,css,js,vscode,github,git\&theme=dark)" /> \</p>
+## 💻 Tech Stack & Skills
 
-## 🚀 My Creative Interests
+### Web Development
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,vscode,github" />
+</p>
 
-| Field                      | Focus                      |
-| :------------------------- | :------------------------- |
-| 💻 Web Development         | Building Creative Websites |
-| 🎨 Graphic Designing       | Visual Creativity          |
-| 🤖 Artificial Intelligence | Exploring AI Technology    |
-| 🌐 Digital Skills          | Learning New Technologies  |
+### Other Skills
 
-## 📊 GitHub Analytics
+<p>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Graphic_Design-C084FC?style=flat-square"/>
+<img src="https://img.shields.io/badge/Computer_Applications-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Portal_Management-9333EA?style=flat-square"/>
+<img src="https://img.shields.io/badge/Event_Management-A855F7?style=flat-square"/>
+</p>
 
-\<div align="center">
+---
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=nandinicodes&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=nandinicodes\&show_icons=true\&theme=midnight-purple\&hide_border=true\&rank_icon=github)" />
+## 📚 Computer Knowledge
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nandinicodes&layout=compact&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=nandinicodes\&layout=compact\&theme=midnight-purple\&hide_border=true)" />
+- O Level & CCC
+- Tally
+- Hindi & English Typing
+- Basic Computer Applications
+- Sales & Customer Communication
+- Follow-ups & Event Management
 
-\<img width="90%" src="[https://streak-stats.demolab.com?user=nandinicodes&theme=midnight-purple&hide_border=true](https://streak-stats.demolab.com?user=nandinicodes\&theme=midnight-purple\&hide_border=true)" />
+---
 
-\</div>
+## 🌐 Connect With Me
 
-## 🌐 Let's Connect
+<p align="center">
+<a href="https://www.linkedin.com/in/nandini-sharma-3b72a9343/">
+<img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://www.instagram.com/sa.khi091/">
+<img src="https://skillicons.dev/icons?i=instagram" width="45"/>
+</a>
+</p>
 
-\<div align="center">
+---
 
-\<a href="[https://www.linkedin.com/in/nandini-sharma-3b72a9343](https://www.linkedin.com/in/nandini-sharma-3b72a9343)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
+<div align="center">
 
-\<a href="[https://www.instagram.com/sa.khi091/](https://www.instagram.com/sa.khi091/)">
-\<img src="[https://img.shields.io/badge/Instagram-Follow-C084FC?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-C084FC?style=for-the-badge\&logo=instagram\&logoColor=white)"/>
-\</a>
+### 💜 My Developer Journey
 
-\</div>
+*Learning Today, Building Tomorrow.*
 
-## 💜 My Developer Motto
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=100&section=footer"/>
 
-\<div align="center">
-
-### "Dream. Design. Develop. Repeat."
-
-*Every expert was once a beginner.*
-
-\<img src="[https://komarev.com/ghpvc/?username=nandinicodes&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge](https://komarev.com/ghpvc/?username=nandinicodes\&label=PROFILE+VIEWS\&color=8B5CF6\&style=for-the-badge)" />
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080810,50:581c87,100\:c084fc&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:080810,50:581c87,100\:c084fc\&height=110\&section=footer)" width="100%"/>
-
-\</div>
+</div>
