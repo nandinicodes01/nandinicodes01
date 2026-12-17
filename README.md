@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**nandinicodes01/nandinicodes01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Nandini Sharma 👋
 
-Here are some ideas to get you started:
+### Aspiring Web Developer | Creative Thinker | Tech Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile! I'm passionate about learning technology and creating meaningful digital experiences.
+
+## 💜 About Me
+- 🌱 Currently learning HTML, CSS & JavaScript
+- 💻 Interested in Web Development
+- 🎨 Exploring Graphic Designing
+- 🤖 Learning about Artificial Intelligence
+- 🎯 Focused on building creative projects
+
+## 🛠️ Skills & Technologies
+- HTML
+- CSS
+- JavaScript
+- Web Development
+- Graphic Designing
+- Basic Computer Applications
+
+## 🌐 Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/nandini-sharma-3b72a9343)
+- [Instagram](https://www.instagram.com/sa.khi091/)
+
+---
+
+⭐ *Thanks for visiting my profile!*
